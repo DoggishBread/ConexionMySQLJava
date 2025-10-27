@@ -1,0 +1,15 @@
+# Archivos de Java compilados
+*.class
+*.jar
+*.war
+
+# Archivos de swap de editores de texto
+*.swp
+*.swo
+
+# Archivos de proyectos de IDEs comunes
+.project
+.classpath
+.settings/
+bin/
+target/
